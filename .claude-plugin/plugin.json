@@ -1,7 +1,7 @@
 {
   "name": "simplify-writing",
   "description": "Rewrite, author, audit and lint technical English with ASD-STE100 guidance. Lints with Vale and harper-cli only.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "Aasim Sani" },
   "repository": "https://github.com/aasimsani/simplify-writing",
   "license": "MIT",

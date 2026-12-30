@@ -1,6 +1,6 @@
 ---
 name: simplify-writing
-version: 0.1.0
+version: 0.2.0
 description: |
   Rewrite, author, audit, or lint prose in docs, READMEs, PR descriptions,
   error messages, release notes, and comments with ASD-STE100 Issue 9
@@ -8,7 +8,8 @@ description: |
   writing direct, apply controlled English, improve procedures or safety
   instructions, or lint English with Vale and Harper. Runs only `vale` and
   `harper-cli`. Never rewrites code, identifiers, command syntax, or exact
-  literals.
+  literals. Also use before writing code comments, docstrings, code reviews,
+  findings, PR descriptions, docs or decision records, for the house style.
 ---
 
 # Simplify Writing
@@ -132,6 +133,9 @@ Use description for mixed text when no sentence gives a command.
 - For filler, hype, or vague AI prose, read [references/ai-prose-overlay.md](references/ai-prose-overlay.md).
 - For finding severity and report shape, read [references/finding-taxonomy.md](references/finding-taxonomy.md).
 - For source verification, read [references/source-notes.md](references/source-notes.md).
+- For code comments, docstrings, review and report prose, PR descriptions, docs
+  and decision records, read [references/house-style.md](references/house-style.md).
+  It applies in STE-flavored mode.
 
 Load a chapter file only when the user asks about that section or the rewrite
 has a hard case covered by it.
@@ -227,7 +231,8 @@ and Harper, and any remaining exceptions.
 - Put one instruction in each sentence unless actions occur at the same time.
 - Use `WARNING` for injury or death risk. Use `CAUTION` for object damage.
 - State the command or condition, then state the possible result.
-- Do not use semicolons or contractions.
+- Do not use semicolons. Do not use contractions in strict mode. The house
+  style allows contractions in STE-flavored text.
 - Use American English unless the governing style guide requires another form.
 - Preserve uncertainty. Never turn advice into a requirement.
 
